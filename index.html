@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="myLolCoach: La mente colmena táctica para League of Legends 2026. Supera el Macro de otras apps con análisis predictivo, coordinación invisible y Ghost Reviewer." />
+  <meta name="keywords" content="myLolCoach, League of Legends, coach, análisis, alternativa apps, Macro, 2026" />
+  <title>myLolCoach — Tu Mente Colmena Táctica | 2026</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Rellax.js for smooth parallax -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/rellax/1.12.1/rellax.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <nav id="main-nav" role="navigation" aria-label="Navegación principal">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="myLolCoach inicio">
+        <span class="logo-icon" aria-hidden="true">⬡</span>
+        <span class="logo-text">myLol<span class="accent-cyan">Coach</span></span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#differential" class="nav-link">Diferencial</a></li>
+        <li><a href="#comparison" class="nav-link">Comparativa</a></li>
+        <li><a href="#download" class="nav-link">Descarga</a></li>
+      </ul>
+      <a href="#download" class="btn btn-outline nav-cta" id="nav-cta-btn">Beta 2026</a>
+    </div>
+  </nav>
+
+  <!-- ========== SECTION 1: HERO ========== -->
+  <section id="hero" class="section section-hero" role="banner" aria-label="Sección principal">
+
+    <!-- Parallax BG layers -->
+    <div class="parallax-layer layer-deep rellax" data-rellax-speed="-8" aria-hidden="true">
+      <svg class="runeterra-map" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Hex grid background -->
+        <defs>
+          <pattern id="hex-pattern" x="0" y="0" width="60" height="52" patternUnits="userSpaceOnUse">
+            <polygon points="30,0 60,15 60,37 30,52 0,37 0,15" fill="none" stroke="#00ffff" stroke-width="0.4" opacity="0.12"/>
+          </pattern>
+          <radialGradient id="glow-center" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#00ffff" stop-opacity="0.08"/>
+            <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+          </radialGradient>
+          <filter id="blur-glow">
+            <feGaussianBlur stdDeviation="3" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <rect width="1200" height="800" fill="url(#hex-pattern)"/>
+        <ellipse cx="600" cy="400" rx="480" ry="320" fill="url(#glow-center)"/>
+        <!-- Abstract continent shapes -->
+        <path d="M 200 150 Q 350 80 500 180 Q 620 240 580 380 Q 540 480 400 460 Q 260 440 220 340 Z" fill="none" stroke="#00ffff" stroke-width="0.8" opacity="0.15"/>
+        <path d="M 650 120 Q 820 100 920 220 Q 980 320 940 420 Q 880 500 760 490 Q 640 470 610 370 Q 590 280 650 120 Z" fill="none" stroke="#d4af37" stroke-width="0.6" opacity="0.1"/>
+        <!-- Data flow lines -->
+        <line x1="500" y1="180" x2="650" y2="120" stroke="#00ffff" stroke-width="0.5" opacity="0.2" stroke-dasharray="4 8"/>
+        <line x1="580" y1="380" x2="610" y2="370" stroke="#00ffff" stroke-width="0.5" opacity="0.25" stroke-dasharray="4 8"/>
+        <!-- Nodes -->
+        <circle cx="500" cy="180" r="3" fill="#00ffff" opacity="0.5" class="pulse-node"/>
+        <circle cx="650" cy="120" r="3" fill="#d4af37" opacity="0.5" class="pulse-node"/>
+        <circle cx="580" cy="380" r="4" fill="#00ffff" opacity="0.7" class="pulse-node"/>
+        <circle cx="400" cy="300" r="2.5" fill="#00ffff" opacity="0.4" class="pulse-node"/>
+        <circle cx="760" cy="300" r="3" fill="#d4af37" opacity="0.4" class="pulse-node"/>
+      </svg>
+    </div>
+
+    <div class="parallax-layer layer-mid rellax" data-rellax-speed="-4" aria-hidden="true">
+      <div class="floating-hexagons" aria-hidden="true">
+        <div class="hex hex-1"></div>
+        <div class="hex hex-2"></div>
+        <div class="hex hex-3"></div>
+        <div class="hex hex-4"></div>
+        <div class="hex hex-5"></div>
+      </div>
+    </div>
+
+    <!-- Hero content -->
+    <div class="hero-content parallax-layer layer-front rellax" data-rellax-speed="-1">
+      <div class="hero-badge" role="status">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span>BETA ABIERTA · 2026</span>
+      </div>
+      <h1 class="hero-title">
+        myLolCoach:<br/>
+        <span class="gradient-text">Tu Mente Colmena</span><br/>
+        Táctica
+      </h1>
+      <p class="hero-subtitle">
+        Supera el Macro de <span class="blitz-ref">otras apps</span>.
+        Anticipa a tu equipo.<br/>
+        <strong class="accent-gold">Gana antes del minuto 20.</strong>
+      </p>
+      <div class="hero-actions">
+        <a href="#download" class="btn btn-primary btn-lg" id="hero-cta-btn">
+          <span class="btn-icon" aria-hidden="true">⬇</span>
+          Descargar Gratis (Beta 2026)
+        </a>
+        <a href="#comparison" class="btn btn-ghost btn-lg" id="hero-compare-btn">
+          Ver comparativa →
+        </a>
+      </div>
+      <div class="hero-stats" role="list" aria-label="Estadísticas">
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">12k+</span>
+          <span class="stat-label">Coaches activos</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">94%</span>
+          <span class="stat-label">Tasa de mejora</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">0ms</span>
+          <span class="stat-label">Latencia de análisis</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-label="Desplázate hacia abajo">
+      <div class="scroll-line"></div>
+      <span class="scroll-text">SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: DIFFERENTIAL ========== -->
+  <section id="differential" class="section section-differential" aria-label="Características diferenciales">
+
+    <div class="parallax-layer rellax" data-rellax-speed="-5" aria-hidden="true">
+      <canvas id="vector-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="section-content">
+      <div class="section-header">
+        <span class="section-tag">MACRO &gt; MICRO</span>
+        <h2 class="section-title">El Diferencial</h2>
+        <p class="section-desc">Tecnología de coordinación invisible que ninguna otra app ofrece en 2026.</p>
+      </div>
+
+      <div class="cards-grid" role="list">
+
+        <!-- Card 1 -->
+        <article class="feature-card card-nexus" role="listitem" id="card-nexus-synapse">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="card-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 60 60" class="card-icon-svg">
+              <polygon points="30,5 55,17.5 55,42.5 30,55 5,42.5 5,17.5" fill="none" stroke="#00ffff" stroke-width="1.5"/>
+              <circle cx="30" cy="30" r="8" fill="none" stroke="#00ffff" stroke-width="1.2"/>
+              <line x1="30" y1="5" x2="30" y2="22" stroke="#00ffff" stroke-width="0.8" opacity="0.5"/>
+              <line x1="55" y1="17.5" x2="38" y2="26" stroke="#00ffff" stroke-width="0.8" opacity="0.5"/>
+              <line x1="55" y1="42.5" x2="38" y2="34" stroke="#00ffff" stroke-width="0.8" opacity="0.5"/>
+              <line x1="30" y1="55" x2="30" y2="38" stroke="#00ffff" stroke-width="0.8" opacity="0.5"/>
+              <line x1="5" y1="42.5" x2="22" y2="34" stroke="#00ffff" stroke-width="0.8" opacity="0.5"/>
+              <line x1="5" y1="17.5" x2="22" y2="26" stroke="#00ffff" stroke-width="0.8" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="card-badge">PREDICCIÓN</div>
+          <h3 class="card-title">Nexus Synapse</h3>
+          <p class="card-desc">Predice la intención de tu equipo sin leer el chat. Analiza patrones de movimiento en tiempo real para anticipar jugadas colectivas antes de que ocurran.</p>
+          <div class="card-footer">
+            <span class="card-tag tag-new">NUEVO EN 2026</span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="feature-card card-gank" role="listitem" id="card-gank-predictor">
+          <div class="card-glow card-glow-gold" aria-hidden="true"></div>
+          <div class="card-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 60 60" class="card-icon-svg card-icon-gold">
+              <path d="M30,5 L55,50 L5,50 Z" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+              <circle cx="30" cy="35" r="6" fill="none" stroke="#d4af37" stroke-width="1.2"/>
+              <path d="M15,50 Q22,30 30,29" stroke="#d4af37" stroke-width="0.8" fill="none" opacity="0.6" stroke-dasharray="3 4"/>
+              <path d="M45,50 Q38,30 30,29" stroke="#d4af37" stroke-width="0.8" fill="none" opacity="0.6" stroke-dasharray="3 4"/>
+            </svg>
+          </div>
+          <div class="card-badge card-badge-gold">VISIÓN</div>
+          <h3 class="card-title">Gank Predictor 2.0</h3>
+          <p class="card-desc">Visualiza las rutas invisibles del jungla enemigo. Cruza datos de timers, visión y posición para proyectar su próxima aparición con 85% de precisión.</p>
+          <div class="card-footer">
+            <span class="card-tag tag-hot">+ POPULAR</span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="feature-card card-ghost" role="listitem" id="card-ghost-reviewer">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="card-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 60 60" class="card-icon-svg">
+              <rect x="10" y="10" width="40" height="30" rx="3" fill="none" stroke="#00ffff" stroke-width="1.5"/>
+              <line x1="18" y1="20" x2="42" y2="20" stroke="#00ffff" stroke-width="0.8" opacity="0.6"/>
+              <line x1="18" y1="26" x2="35" y2="26" stroke="#00ffff" stroke-width="0.8" opacity="0.4"/>
+              <line x1="18" y1="32" x2="38" y2="32" stroke="#00ffff" stroke-width="0.8" opacity="0.3"/>
+              <path d="M30,40 L30,50" stroke="#00ffff" stroke-width="1.5" opacity="0.7"/>
+              <line x1="20" y1="50" x2="40" y2="50" stroke="#00ffff" stroke-width="1.5" opacity="0.7"/>
+              <circle cx="45" cy="14" r="7" fill="#0a0a0a" stroke="#00ffff" stroke-width="1"/>
+              <text x="45" y="18" text-anchor="middle" fill="#00ffff" font-size="8" font-family="Inter">!</text>
+            </svg>
+          </div>
+          <div class="card-badge">REVISIÓN</div>
+          <h3 class="card-title">Ghost Reviewer</h3>
+          <p class="card-desc">Aprende Macro post-partida con análisis de "Oportunidad Perdida". Cada decisión incorrecta se resalta con el camino óptimo que debiste tomar.</p>
+          <div class="card-footer">
+            <span class="card-tag tag-pro">PRO</span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: COMPARISON ========== -->
+  <section id="comparison" class="section section-comparison" aria-label="Comparativa con otras apps">
+
+    <div class="parallax-layer rellax" data-rellax-speed="-4" aria-hidden="true">
+      <div class="bar-chart-bg" aria-hidden="true">
+        <div class="bar-item bar-animated" style="--bar-h: 40%; --bar-delay: 0s" aria-hidden="true"></div>
+        <div class="bar-item bar-animated" style="--bar-h: 65%; --bar-delay: 0.15s" aria-hidden="true"></div>
+        <div class="bar-item bar-animated bar-gold" style="--bar-h: 85%; --bar-delay: 0.3s" aria-hidden="true"></div>
+        <div class="bar-item bar-animated" style="--bar-h: 55%; --bar-delay: 0.45s" aria-hidden="true"></div>
+        <div class="bar-item bar-animated bar-gold" style="--bar-h: 90%; --bar-delay: 0.6s" aria-hidden="true"></div>
+        <div class="bar-item bar-animated" style="--bar-h: 45%; --bar-delay: 0.75s" aria-hidden="true"></div>
+        <div class="bar-item bar-animated bar-gold" style="--bar-h: 78%; --bar-delay: 0.9s" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="section-content">
+      <div class="section-header">
+        <span class="section-tag">ANÁLISIS COMPARATIVO</span>
+        <h2 class="section-title">Mejor que <span class="blitz-ref">otras apps</span></h2>
+        <p class="section-desc">No es una opinión. Es una diferencia arquitectural.</p>
+      </div>
+
+      <div class="comparison-wrap">
+        <table class="comparison-table" role="table" aria-label="Comparativa de funcionalidades">
+          <thead>
+            <tr role="row">
+              <th scope="col" class="col-feature" role="columnheader">Funcionalidad</th>
+              <th scope="col" class="col-blitz" role="columnheader">
+                <div class="th-brand th-brand-blitz">
+                  <span class="brand-dot dot-red" aria-hidden="true"></span>
+                  Otras Apps
+                </div>
+              </th>
+              <th scope="col" class="col-mlc" role="columnheader">
+                <div class="th-brand th-brand-mlc">
+                  <span class="brand-dot dot-cyan" aria-hidden="true"></span>
+                  myLolCoach
+                </div>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="table-row" role="row">
+              <td class="feature-name" role="cell">Análisis en tiempo real</td>
+              <td class="feature-blitz" role="cell"><span class="check check-partial" aria-label="Parcial">◐</span></td>
+              <td class="feature-mlc" role="cell"><span class="check check-full" aria-label="Completo">✦</span></td>
+            </tr>
+            <tr class="table-row table-row-highlight" role="row">
+              <td class="feature-name" role="cell">
+                <span class="feat-highlight">Coordinación de Equipo Inédita</span>
+              </td>
+              <td class="feature-blitz" role="cell"><span class="check check-no" aria-label="No disponible">✕</span></td>
+              <td class="feature-mlc" role="cell"><span class="check check-full" aria-label="Completo">✦</span></td>
+            </tr>
+            <tr class="table-row" role="row">
+              <td class="feature-name" role="cell">Predicción de ganks (IA)</td>
+              <td class="feature-blitz" role="cell"><span class="check check-partial" aria-label="Parcial">◐</span></td>
+              <td class="feature-mlc" role="cell"><span class="check check-full" aria-label="Completo">✦</span></td>
+            </tr>
+            <tr class="table-row table-row-highlight" role="row">
+              <td class="feature-name" role="cell">
+                <span class="feat-highlight">Análisis Psicológico de Tilt</span>
+              </td>
+              <td class="feature-blitz" role="cell"><span class="check check-no" aria-label="No disponible">✕</span></td>
+              <td class="feature-mlc" role="cell"><span class="check check-full" aria-label="Completo">✦</span></td>
+            </tr>
+            <tr class="table-row" role="row">
+              <td class="feature-name" role="cell">Ghost Reviewer post-partida</td>
+              <td class="feature-blitz" role="cell"><span class="check check-no" aria-label="No disponible">✕</span></td>
+              <td class="feature-mlc" role="cell"><span class="check check-full" aria-label="Completo">✦</span></td>
+            </tr>
+            <tr class="table-row" role="row">
+              <td class="feature-name" role="cell">Revisión de Macro contextual</td>
+              <td class="feature-blitz" role="cell"><span class="check check-partial" aria-label="Parcial">◐</span></td>
+              <td class="feature-mlc" role="cell"><span class="check check-full" aria-label="Completo">✦</span></td>
+            </tr>
+            <tr class="table-row table-row-highlight" role="row">
+              <td class="feature-name" role="cell">
+                <span class="feat-highlight">Nexus Synapse (mente colmena)</span>
+              </td>
+              <td class="feature-blitz" role="cell"><span class="check check-no" aria-label="No disponible">✕</span></td>
+              <td class="feature-mlc" role="cell"><span class="check check-full" aria-label="Completo">✦</span></td>
+            </tr>
+            <tr class="table-row" role="row">
+              <td class="feature-name" role="cell">Cumplimiento Riot API 2026</td>
+              <td class="feature-blitz" role="cell"><span class="check check-partial" aria-label="Parcial">◐</span></td>
+              <td class="feature-mlc" role="cell"><span class="check check-full" aria-label="Completo">✦</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="legend" role="list" aria-label="Leyenda de la tabla">
+          <div class="legend-item" role="listitem"><span class="check check-full" aria-hidden="true">✦</span> Disponible</div>
+          <div class="legend-item" role="listitem"><span class="check check-partial" aria-hidden="true">◐</span> Parcial</div>
+          <div class="legend-item" role="listitem"><span class="check check-no" aria-hidden="true">✕</span> No disponible</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: DOWNLOAD ========== -->
+  <section id="download" class="section section-download" aria-label="Descarga myLolCoach">
+
+    <div class="parallax-layer rellax" data-rellax-speed="-6" aria-hidden="true">
+      <div class="nexus-glow-bg" aria-hidden="true">
+        <div class="nexus-ring ring-1" aria-hidden="true"></div>
+        <div class="nexus-ring ring-2" aria-hidden="true"></div>
+        <div class="nexus-ring ring-3" aria-hidden="true"></div>
+        <div class="nexus-core" aria-hidden="true">
+          <svg viewBox="0 0 100 100" class="nexus-icon" aria-hidden="true">
+            <polygon points="50,5 95,27.5 95,72.5 50,95 5,72.5 5,27.5" fill="none" stroke="#00ffff" stroke-width="2"/>
+            <polygon points="50,20 80,35 80,65 50,80 20,65 20,35" fill="none" stroke="#00ffff" stroke-width="1" opacity="0.5"/>
+            <circle cx="50" cy="50" r="12" fill="#00ffff" opacity="0.15"/>
+            <circle cx="50" cy="50" r="6" fill="#00ffff" opacity="0.7"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-content download-content">
+      <div class="section-header">
+        <span class="section-tag">EVOLUCIÓN DEL META</span>
+        <h2 class="section-title download-title">
+          Únete a la<br/>
+          <span class="gradient-text">Evolución del LoL</span>
+        </h2>
+        <p class="section-desc download-desc">
+          La beta 2026 ya está disponible. Gratis. Sin límites de análisis.<br/>
+          Sin compromisos. Solo victoria.
+        </p>
+      </div>
+
+      <div class="download-actions">
+        <a href="#" class="btn btn-primary btn-xl" id="download-main-btn" aria-label="Descargar myLolCoach Beta 2026 gratis">
+          <span class="btn-icon" aria-hidden="true">⬡</span>
+          Únete a la Evolución del LoL
+        </a>
+        <p class="download-note">
+          <span class="note-icon" aria-hidden="true">🛡</span>
+          Compatibilidad certificada con Riot API 2026. 100% seguro.
+        </p>
+      </div>
+
+      <div class="platform-badges" role="list" aria-label="Plataformas disponibles">
+        <div class="platform-badge" role="listitem">
+          <span class="platform-icon" aria-hidden="true">⊞</span>
+          <span>Windows 10/11</span>
+        </div>
+        <div class="platform-badge" role="listitem">
+          <span class="platform-icon" aria-hidden="true">◎</span>
+          <span>macOS 14+</span>
+        </div>
+        <div class="platform-badge" role="listitem">
+          <span class="platform-icon" aria-hidden="true">◈</span>
+          <span>Linux AppImage</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon" aria-hidden="true">⬡</span>
+          <span class="logo-text">myLol<span class="accent-cyan">Coach</span></span>
+        </div>
+        <nav class="footer-links" aria-label="Links del footer">
+          <a href="#" class="footer-link" id="footer-riot-link">Riot API Compliance 2026</a>
+          <a href="#" class="footer-link" id="footer-terms-link">Términos de Uso</a>
+          <a href="#" class="footer-link" id="footer-privacy-link">Privacidad</a>
+          <a href="mailto:contact@mylolcoach.gg" class="footer-link" id="footer-contact-link">Contacto</a>
+        </nav>
+        <p class="footer-legal">
+          myLolCoach no está afiliado con Riot Games. League of Legends es una marca registrada de Riot Games, Inc.<br/>
+          © 2026 myLolCoach. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
